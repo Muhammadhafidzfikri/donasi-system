@@ -1,0 +1,44 @@
+    html, body {
+        height: 100%; /* Memastikan html dan body mengisi seluruh tinggi layar */
+        margin: 0; /* Menghapus margin default */
+        padding: 0; /* Menghapus padding default */
+    }
+    body {
+        font-family: 'Roboto', sans-serif;
+        background-image: url("../images/back_dash.png");
+        background-size: cover;
+        background-position: center;
+}
+     .card-body {
+        position: relative;
+        padding: 20px;
+    }
+    
+    .table-container {
+        position: relative;
+        z-index: 1;
+    }
+    
+    .table {
+        width: 70%;  /* Menentukan ukuran tabel lebih kecil */
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.8);  /* Latar belakang putih semi-transparan */
+        border-radius: 10px;  /* Menambahkan sudut yang lebih halus pada tabel */
+    }
+    
+    .card {
+        border-radius: 10px;  /* Menambahkan sudut yang lebih halus pada card */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);  /* Memberikan bayangan pada card */
+    }
+    
+    .card-header {
+        border-radius: 10px 10px 0 0;  /* Membulatkan sudut atas card */
+    }
+    
+    .table-bordered {
+        border: 1px solid #ddd;  /* Menambahkan border pada tabel */
+    }
+    
+    .table-hover tbody tr:hover {
+        background-color: #f1f1f1;  /* Menambahkan highlight saat hover pada baris tabel */
+    }
